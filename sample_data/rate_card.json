@@ -1,0 +1,41 @@
+{
+  "marketplace": "DemoMart (fictional)",
+  "commission_pct": {
+    "Electronics accessories": 12,
+    "Home & kitchen": 15,
+    "Apparel": 18
+  },
+  "shipping_slabs": [
+    [
+      500,
+      45
+    ],
+    [
+      1000,
+      65
+    ],
+    [
+      2000,
+      95
+    ],
+    [
+      5000,
+      140
+    ]
+  ],
+  "fixed_fee_bands": [
+    [
+      500,
+      10
+    ],
+    [
+      1000,
+      20
+    ],
+    [
+      null,
+      35
+    ]
+  ],
+  "settlement_cycle_days": 10
+}

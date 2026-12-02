@@ -1,0 +1,30 @@
+order_id,reason
+DM-2611-0001,Return received damaged
+DM-2611-0006,Paid more than expected
+DM-2611-0007,Shipping fee overcharged
+DM-2611-0009,Unexplained charge
+DM-2611-0025,Commission overcharged
+DM-2611-0028,Commission not refunded on return
+DM-2611-0029,"Refund deducted, no return on record"
+DM-2611-0035,Sale amount short
+DM-2611-0037,Order not settled
+DM-2611-0039,Unexplained charge
+DM-2611-0040,Sale amount short
+DM-2611-0042,Commission overcharged
+DM-2611-0045,Shipping fee overcharged
+DM-2611-0047,Order not settled
+DM-2611-0050,Fixed fee charged twice
+DM-2611-0053,Commission overcharged
+DM-2611-0057,Penalty charged
+DM-2611-0060,Shipping fee overcharged
+DM-2611-0065,Order not settled
+DM-2611-0069,Return not received back
+DM-2611-0074,Return not received back
+DM-2611-0078,Commission charged twice
+DM-2611-0079,Shipping fee overcharged
+DM-2611-0082,Penalty charged
+DM-2611-0085,Shipping fee overcharged
+DM-2611-0088,Unexplained charge
+DM-2610-0931,Settlement line for unknown order
+DM-2611-0029,Paid more than expected
+DM-2611-0029,"Return shipping charged, no return on record"

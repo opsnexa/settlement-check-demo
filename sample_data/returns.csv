@@ -1,0 +1,10 @@
+order_id,return_date,return_type,received_condition
+DM-2611-0001,2026-11-08,Undelivered,Damaged
+DM-2611-0014,2026-11-13,Customer return,Good
+DM-2611-0017,2026-11-17,Customer return,Good
+DM-2611-0021,2026-11-15,Customer return,Good
+DM-2611-0028,2026-11-16,Customer return,Good
+DM-2611-0058,2026-11-27,Customer return,Good
+DM-2611-0064,2026-11-24,Customer return,Good
+DM-2611-0069,2026-11-27,Undelivered,Not received
+DM-2611-0074,2026-11-28,Customer return,Not received
